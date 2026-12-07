@@ -2,18 +2,18 @@ class CljKondo < Formula
 
   desc "A minimal and opinionated linter for Clojure code that sparks joy."
   homepage "https://github.com/borkdude/clj-kondo"
-  version "2026.12.01"
+  version "2026.12.07"
 
   if OS.linux?
-    url "https://github.com/borkdude/clj-kondo/releases/download/v2026.12.01/clj-kondo-2026.12.01-linux-static-amd64.zip"
-    sha256 "c7649e7093a919ed793136dfee367cd295c55a9c93f6d4ee6ddc76be0ef65e50"
+    url "https://github.com/borkdude/clj-kondo/releases/download/v2026.12.07/clj-kondo-2026.12.07-linux-static-amd64.zip"
+    sha256 "cdfbfac3e03661aaf6d6c8a052109430371d571bb41ef2ec12d3c529242bd46e"
   else
     if Hardware::CPU.arm?
-      url "https://github.com/borkdude/clj-kondo/releases/download/v2026.12.01/clj-kondo-2026.12.01-macos-aarch64.zip"
-      sha256 "986c670fc79808fe0611a0d37002d9fe3ad9745fe336f5762a27f011297af6b4"
+      url "https://github.com/borkdude/clj-kondo/releases/download/v2026.12.07/clj-kondo-2026.12.07-macos-aarch64.zip"
+      sha256 "96f87a5a4f335a5b4b6127a7849292ad6499dcd149854682c76a770f67b9d2c8"
     else
-      url "https://github.com/borkdude/clj-kondo/releases/download/v2026.12.01/clj-kondo-2026.12.01-macos-amd64.zip"
-      sha256 "3cb27b6d66875bbfc24bf9084164c370ce7beefa74d1543f100efb1f250cb759"
+      url "https://github.com/borkdude/clj-kondo/releases/download/v2026.12.07/clj-kondo-2026.12.07-macos-amd64.zip"
+      sha256 "a41f41b643cde453c683da6700353b04a517e298e126d48cd1c205149ff6db41"
     end
   end
 
